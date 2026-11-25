@@ -1,3 +1,9 @@
+<p align="center">
+  <img src="./333.png" 
+       alt="Air Quality Monitoring & Analysis System"
+       width="100%">
+</p>
+
 # 🌍 Air Quality Monitoring & Analysis System
 
 ## 📌 Project Overview
